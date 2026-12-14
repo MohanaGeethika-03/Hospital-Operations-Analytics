@@ -123,9 +123,21 @@ The analysis supports data-driven decision-making by identifying areas that requ
 - Business analysis
 - Insight generation and recommendations
 
-
-
 **Project:**  Hospital-Operations-Analytics 
 **Tool:** Microsoft Power BI  
 **Domain:** Healthcare Analytics  
 **Role:** BI Analyst
+
+## Dashboard Screenshots
+
+1. [Final Dashboard](Dashboard-Screenshots/final_dashboard.png)
+
+2. [Appointment Demand Report](Dashboard-Screenshots/appointment_demand_report.png)
+
+3. [Patient Appointment Behaviour Report](Dashboard-Screenshots/patient_appointment_behaviour_report.png)
+
+4. [Treatment Performance Report](Dashboard-Screenshots/treatment_performance_report.png)
+
+5. [Doctor and Room Performance Report](Dashboard-Screenshots/doctor_and_room_performance_report.png)
+
+6. [Appointment and Treatment Problems Report](Dashboard-Screenshots/appointment_and_treatment_problems_report.png)
